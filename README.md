@@ -63,3 +63,24 @@ Acceptance Criteria define the conditions that a feature must meet to be accepte
 - Payment can be made using multiple methods (Credit Card, PayPal).  
 - Confirmation email is sent after successful booking.  
 - System prevents booking if property is unavailable.
+
+
+## What is Requirement Analysis?
+
+Requirement Analysis is the process of **gathering, evaluating, and defining the needs and expectations of stakeholders** for a software project. It is a critical phase in the Software Development Lifecycle (SDLC) that ensures the final product meets the intended purpose and satisfies the users’ requirements.
+
+### Key Aspects of Requirement Analysis:
+- **Elicitation:** Collecting requirements from stakeholders through interviews, surveys, workshops, or observation.
+- **Documentation:** Clearly recording functional and non-functional requirements in a structured format, such as Software Requirement Specifications (SRS).
+- **Validation:** Ensuring the requirements are complete, consistent, feasible, and testable.
+- **Prioritization:** Determining which requirements are most critical to meet project goals and stakeholder expectations.
+
+### Importance in the SDLC:
+1. **Reduces Errors and Misunderstandings:** Proper requirement analysis minimizes ambiguity and ensures developers understand exactly what is needed.
+2. **Cost and Time Efficiency:** Identifying requirements early helps avoid costly changes during development or after deployment.
+3. **Improves Communication:** Creates a clear, shared understanding among stakeholders, developers, and project managers.
+4. **Guides Design and Development:** Acts as a blueprint for the architecture, design, and implementation phases.
+5. **Ensures Product Quality:** Helps in creating a product that meets user needs and delivers business value.
+
+In short, Requirement Analysis is the foundation for successful software development, ensuring that the project stays on track, meets user expectations, and delivers value efficiently.
+
